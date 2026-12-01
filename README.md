@@ -101,4 +101,4 @@ The Actor is paid per result: **$1.50 per 1,000 results**, nothing per run. `max
 
 ## License
 
-MIT for the code in this repository. Made by [vøiddo](https://voiddo.com).
+MIT for the code in this repository. Made by [vøiddo](https://voiddo.com/?src=gh).
